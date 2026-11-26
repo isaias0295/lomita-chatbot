@@ -1,0 +1,14 @@
+{
+  "categoria": "genero",
+  "ultima_revision": "2026-11-18",
+  "intents": [
+    { "id": "violencia_genero", "titulo": "Violencia de género o familiar", "urgente": true,
+      "palabras_clave": ["violencia de genero", "violencia familiar", "maltrato", "violencia domestica", "ayuda mujer", "violencia machista", "me maltrata", "denunciar violencia", "area mujer"],
+      "respuesta": "No estás sola ni solo. Si estás en peligro ahora, llamá al **911**. La línea **144** es gratuita, atiende las 24 horas y te orienta de forma confidencial. Para conocer los espacios de atención del Municipio, consultá con el CAV.",
+      "acciones": ["@tel_144", "@tel_911", "@cav_whatsapp"], "relacionadas": ["diversidad"] },
+    { "id": "diversidad", "titulo": "Diversidad e identidad de género",
+      "palabras_clave": ["diversidad", "diversidad sexual", "identidad de genero", "trans", "cambio de nombre", "ley de identidad", "cambio de genero", "dni trans", "no binario"],
+      "respuesta": "La Ley de Identidad de Género (26.743) permite cambiar el nombre y el género en el DNI mediante un trámite en el Registro Civil, sin autorización judicial ni médica. El Municipio también tiene un consultorio de salud para la comunidad LGBT. Para acompañamiento, consultá con el CAV.",
+      "acciones": ["@cav_whatsapp"], "relacionadas": ["salud_lgbt", "dni"], "verificar": true }
+  ]
+}

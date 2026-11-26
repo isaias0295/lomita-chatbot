@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:host { all: initial; }
+
+.lomita-root, .lomita-root * { box-sizing: border-box; }
+.lomita-root { font-family: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.45; color: #0B1B4D; }
+.lomita-root button { font-family: inherit; }
+
+@media (prefers-reduced-motion: reduce) {
+  .lomita-root *, .lomita-root *::before, .lomita-root *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

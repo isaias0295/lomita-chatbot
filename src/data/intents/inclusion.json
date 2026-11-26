@@ -1,0 +1,20 @@
+{
+  "categoria": "inclusion",
+  "ultima_revision": "2026-11-18",
+  "intents": [
+    { "id": "cud", "titulo": "Certificado Único de Discapacidad (CUD)", "destacada": true,
+      "palabras_clave": ["cud", "certificado de discapacidad", "certificado unico de discapacidad", "discapacidad", "junta evaluadora", "tramitar cud", "requisitos cud", "certificado unico"],
+      "respuesta": "El CUD se evalúa en la **Junta Evaluadora de Discapacidad**: Av. Gral. Frías 1115, Parque de Lomas. Los requisitos cambian según el tipo de discapacidad (abajo te dejo cada uno).\nTené en cuenta que el DNI debe ser original, legible y con domicilio en Lomas de Zamora, más una fotocopia. En discapacidad motora la presencia de la persona es obligatoria, y los cambios de turno se piden con 48 horas de anticipación.\nConsultas por mail: juntaevaluadoraimdiam@lomasdezamora.gov.ar",
+      "acciones": [{ "tipo": "link", "label": "Requisitos: motora", "url": "{{urls.cud_motora}}" }, { "tipo": "link", "label": "Requisitos: visual", "url": "{{urls.cud_visual}}" }, { "tipo": "link", "label": "Requisitos: mental", "url": "{{urls.cud_mental}}" }, { "tipo": "link", "label": "Requisitos: renal", "url": "{{urls.cud_renal}}" }, { "tipo": "link", "label": "Requisitos: cardiológico", "url": "{{urls.cud_cardio}}" }],
+      "relacionadas": ["pase_libre", "puntos_inclusivos"] },
+    { "id": "puntos_inclusivos", "titulo": "Puntos Inclusivos en los barrios",
+      "palabras_clave": ["puntos inclusivos", "punto inclusivo", "agencia de discapacidad", "asesoramiento discapacidad", "ayudas tecnicas", "silla de ruedas", "audifonos", "andador"],
+      "respuesta": "Los **Puntos Inclusivos** acercan asesoramiento y gestión de trámites de la Agencia de Discapacidad a los barrios. Algunos días y lugares:\n• Lunes de 8 a 14: CGM Centenario (M. Rodríguez 430).\n• Martes de 8 a 14: CGM Lomas (Las Heras 2299).\n• Miércoles de 8 a 14: CGM San José (Av. Eva Perón 2940).\nPueden sumarse otros días y sedes: confirmalo con el CAV.",
+      "acciones": ["@cav_whatsapp"], "relacionadas": ["cud", "pase_libre"], "verificar": true },
+    { "id": "pase_libre", "titulo": "Pase Libre Multimodal",
+      "palabras_clave": ["pase libre", "pase multimodal", "pase libre multimodal", "boleto gratuito", "transporte gratuito", "trasplantado", "trasplantada", "lista de espera de trasplante"],
+      "respuesta": "El **Pase Libre Multimodal** es una credencial gratuita de transporte para personas con discapacidad, trasplantadas y en lista de espera de trasplante. El Municipio entrega credenciales en el Palacio Municipal. Para saber requisitos y cómo iniciarlo, consultá con el CAV o con la Agencia de Discapacidad.",
+      "acciones": ["@cav_whatsapp", { "tipo": "link", "label": "Trámites de transporte", "url": "{{urls.guia_transito}}" }],
+      "relacionadas": ["cud", "pase_transporte"], "verificar": true }
+  ]
+}

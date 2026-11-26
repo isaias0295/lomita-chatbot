@@ -1,0 +1,26 @@
+{
+  "categoria": "general",
+  "ultima_revision": "2026-11-18",
+  "intents": [
+    { "id": "saludo", "titulo": "Saludo", "menu": true,
+      "palabras_clave": ["hola", "holis", "buenas", "buen dia", "buenas tardes", "buenas noches", "hey"],
+      "respuesta": "¡Hola! Soy Lomita, tu asistente virtual del Municipio de Lomas de Zamora. Contame qué necesitás o elegí un tema." },
+    { "id": "gracias", "titulo": "Agradecimiento",
+      "palabras_clave": ["gracias", "muchas gracias", "genial", "perfecto", "excelente", "listo", "dale", "ok", "buenisimo", "barbaro"],
+      "respuesta": "¡De nada! Si necesitás algo más, acá estoy." },
+    { "id": "chau", "titulo": "Despedida",
+      "palabras_clave": ["chau", "adios", "hasta luego", "nos vemos"],
+      "respuesta": "¡Hasta pronto! Cuando quieras volver a consultar, acá voy a estar." },
+    { "id": "quien_sos", "titulo": "¿Quién es Lomita?",
+      "palabras_clave": ["quien sos", "quien eres", "sos un robot", "sos una persona", "sos real", "que sos", "cual es tu nombre"],
+      "respuesta": "Soy Lomita, la asistente virtual del Municipio de Lomas de Zamora. No soy una persona: respondo con información oficial y te derivo a los canales correctos. Si preferís hablar con alguien, decímelo y te paso los contactos.",
+      "relacionadas": ["humano", "ayuda"] },
+    { "id": "ayuda", "titulo": "¿Qué puedo preguntarte?", "menu": true,
+      "palabras_clave": ["ayuda", "ayudame", "menu", "inicio", "que podes hacer", "que sabes", "opciones", "temas", "empezar"],
+      "respuesta": "Puedo ayudarte con trámites, salud, servicios públicos, reclamos, atención al vecino, cultura y más. Elegí un tema o escribime tu consulta con tus palabras." },
+    { "id": "humano", "titulo": "Hablar con una persona",
+      "palabras_clave": ["hablar con una persona", "hablar con alguien", "persona real", "operador", "operadora", "atencion humana", "agente", "quiero hablar"],
+      "respuesta": "Claro. Estos son los canales donde te atiende una persona del Centro de Atención Vecinal (CAV):\n• WhatsApp {{cav.whatsapp}}: {{cav.horario_whatsapp}}.\n• Teléfonos {{cav.tel1}} y {{cav.tel2}}.\n• En persona: {{cav.direccion}}, {{cav.horario_presencial}}.",
+      "acciones": ["@cav_whatsapp", "@cav_tel", "@cav_mapa"] }
+  ]
+}

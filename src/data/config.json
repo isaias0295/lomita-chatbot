@@ -1,0 +1,46 @@
+{
+  "bot": { "nombre": "Lomita", "tagline": "Siempre cerca para ayudarte" },
+  "cav": {
+    "whatsapp": "15 2193-7726",
+    "whatsapp_intl": "5491121937726",
+    "horario_whatsapp": "de lunes a viernes de 8 a 20, y sábados, domingos y feriados de 8 a 13",
+    "tel1": "0800-122-5662",
+    "tel2": "0800-666-6666",
+    "direccion": "Azara 237",
+    "horario_presencial": "de lunes a viernes de 8 a 14"
+  },
+  "urls": {
+    "home": "https://lomasdezamora.gov.ar",
+    "comunidad": "https://comunidad.lomasdezamora.gov.ar/",
+    "guia": "https://lomasdezamora.eregulations.org/",
+    "guia_transito": "https://lomasdezamora.eregulations.org/menu/74?l=es",
+    "guia_sociales": "https://ldz.eregulations.org/menu/94?l=es",
+    "guia_negocio": "https://ldz.eregulations.org/menu/1?l=es",
+    "fondo_juventud": "https://www.lomasdezamora.gov.ar/ycaf",
+    "congreso": "https://lomasdezamora.gov.ar/congreso-comunidad-2026",
+    "dni": "https://www.argentina.gob.ar/dni",
+    "abc": "https://abc.gob.ar",
+    "mapa_cav": "https://www.google.com/maps/search/?api=1&query=Azara+237+Lomas+de+Zamora",
+    "cud_motora": "https://lomasdezamora.gov.ar/pdf/cud/Requisitos_Discapacidad_Motora.pdf",
+    "cud_visual": "https://lomasdezamora.gov.ar/pdf/cud/Requisitos_Discapacidad_Visual.pdf",
+    "cud_mental": "https://lomasdezamora.gov.ar/pdf/cud/Requisitos_Discapacidad_Mental.pdf",
+    "cud_renal": "https://lomasdezamora.gov.ar/pdf/cud/Requisitos_Visceral_Renal.pdf",
+    "cud_cardio": "https://lomasdezamora.gov.ar/pdf/cud/Requisitos_Visceral_Cardiol%C3%B3gico.pdf"
+  },
+  "actions": {
+    "cav_whatsapp": { "tipo": "whatsapp", "label": "Escribir al WhatsApp del CAV", "phone": "{{cav.whatsapp_intl}}", "text": "Hola, tengo una consulta." },
+    "cav_tel": { "tipo": "tel", "label": "Llamar al {{cav.tel1}}", "number": "{{cav.tel1}}" },
+    "cav_tel2": { "tipo": "tel", "label": "Llamar al {{cav.tel2}}", "number": "{{cav.tel2}}" },
+    "cav_mapa": { "tipo": "link", "label": "Ver {{cav.direccion}} en el mapa", "url": "{{urls.mapa_cav}}" },
+    "comunidad": { "tipo": "link", "label": "Ir a Comunidad Lomas", "url": "{{urls.comunidad}}" },
+    "guia": { "tipo": "link", "label": "Ver la guía de trámites", "url": "{{urls.guia}}" },
+    "home": { "tipo": "link", "label": "Sitio oficial del Municipio", "url": "{{urls.home}}" },
+    "tel_911": { "tipo": "tel", "label": "Llamar al 911", "number": "911" },
+    "tel_107": { "tipo": "tel", "label": "Llamar al 107 (SAME)", "number": "107" },
+    "tel_100": { "tipo": "tel", "label": "Llamar al 100 (Bomberos)", "number": "100" },
+    "tel_144": { "tipo": "tel", "label": "Llamar al 144", "number": "144" },
+    "tel_102": { "tipo": "tel", "label": "Llamar al 102 (niñez)", "number": "102" },
+    "tel_135": { "tipo": "tel", "label": "Llamar al 135", "number": "135" }
+  },
+  "ai": { "enabled": false }
+}

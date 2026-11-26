@@ -1,0 +1,14 @@
+{
+  "categoria": "ambiente",
+  "ultima_revision": "2026-11-18",
+  "intents": [
+    { "id": "mascotas", "titulo": "Mascotas, castraciones y vacunas",
+      "palabras_clave": ["mascota", "mascotas", "perro", "gato", "castracion", "castrar", "antirrabica", "veterinaria", "perro suelto", "animal abandonado", "zoonosis", "me mordio un perro"],
+      "respuesta": "Para castraciones, vacunación antirrábica o consultas por animales sueltos o abandonados, escribile al CAV: te indican el servicio, los días y si hace falta turno. Si una persona fue mordida, acudí cuanto antes a un centro de salud.",
+      "acciones": ["@cav_whatsapp", "@cav_tel"], "relacionadas": ["salud_centros"], "verificar": true },
+    { "id": "reciclaje", "titulo": "Reciclaje y residuos especiales",
+      "palabras_clave": ["reciclaje", "reciclar", "puntos verdes", "punto verde", "separacion de residuos", "residuos reciclables", "pilas", "aceite usado", "residuos electronicos"],
+      "respuesta": "Para saber dónde llevar materiales reciclables, pilas, aceite usado o residuos electrónicos, consultá con el CAV las campañas y puntos de recepción vigentes.",
+      "acciones": ["@cav_whatsapp", "@home"], "relacionadas": ["recoleccion", "residuos_voluminosos"], "verificar": true }
+  ]
+}

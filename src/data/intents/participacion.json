@@ -1,0 +1,14 @@
+{
+  "categoria": "participacion",
+  "ultima_revision": "2026-11-18",
+  "intents": [
+    { "id": "congreso_comunidad", "titulo": "Congreso de la Comunidad 2026",
+      "palabras_clave": ["congreso de la comunidad", "congreso", "precongreso", "precongresos", "participacion ciudadana", "participar", "propuestas vecinales", "reunion de vecinos", "asamblea"],
+      "respuesta": "Podés sumarte a los precongresos del **Congreso de la Comunidad 2026** y consultar el cronograma de cada barrio completando el formulario de la web oficial.",
+      "acciones": [{ "tipo": "link", "label": "Sumarme / ver cronograma", "url": "{{urls.congreso}}" }], "relacionadas": ["novedades", "juventud_fondo"] },
+    { "id": "novedades", "titulo": "Noticias y novedades",
+      "palabras_clave": ["noticias", "novedades", "anuncios", "obras", "obra publica", "ultimas noticias"],
+      "respuesta": "Las noticias, obras y anuncios del Municipio se publican en el sitio oficial.",
+      "acciones": ["@home"], "relacionadas": ["cultura_agenda", "congreso_comunidad"], "verificar": true }
+  ]
+}

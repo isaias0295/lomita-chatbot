@@ -1,0 +1,19 @@
+{
+  "categoria": "comercio",
+  "ultima_revision": "2026-11-18",
+  "intents": [
+    { "id": "habilitacion_comercial", "titulo": "Habilitar un comercio", "destacada": true,
+      "palabras_clave": ["habilitacion", "habilitar", "comercio", "negocio", "abrir un negocio", "local comercial", "habilitacion comercial", "abrir un local", "inicio de actividad", "habilitar mi local", "kiosco", "poner un negocio", "poner un local", "abrir un kiosco"],
+      "respuesta": "Podés gestionar la habilitación de tu negocio íntegramente ante el Municipio. La guía de trámites de **tu negocio** detalla cada paso y los requisitos.",
+      "acciones": [{ "tipo": "link", "label": "Ver trámites de tu negocio", "url": "{{urls.guia_negocio}}" }, "@cav_whatsapp"],
+      "relacionadas": ["emprendedores", "tramites_guia"] },
+    { "id": "emprendedores", "titulo": "Emprendedores y ferias",
+      "palabras_clave": ["emprendedor", "emprendedora", "emprender", "emprendimiento", "feria de emprendedores", "puesto en feria", "financiamiento", "microcredito"],
+      "respuesta": "Para programas de acompañamiento, capacitación o ferias para emprendedores, consultá la oferta vigente con el CAV o en el sitio oficial.",
+      "acciones": ["@cav_whatsapp", "@home"], "relacionadas": ["habilitacion_comercial", "empleo_capacitacion"], "verificar": true },
+    { "id": "empleo_capacitacion", "titulo": "Empleo y cursos de oficios",
+      "palabras_clave": ["empleo", "trabajo", "bolsa de trabajo", "busco trabajo", "curso de oficio", "oficios", "capacitacion", "formacion profesional", "oficina de empleo", "buscar trabajo"],
+      "respuesta": "Para consultar sobre capacitaciones, cursos de oficios y orientación laboral, escribile al CAV: te indican qué propuestas hay vigentes y cómo inscribirte. Los cursos de los centros culturales se piden desde Comunidad Lomas.",
+      "acciones": ["@cav_whatsapp", "@comunidad"], "relacionadas": ["cultura_cursos", "emprendedores"], "verificar": true }
+  ]
+}

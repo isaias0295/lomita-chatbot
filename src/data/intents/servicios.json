@@ -1,0 +1,27 @@
+{
+  "categoria": "servicios",
+  "ultima_revision": "2026-11-18",
+  "intents": [
+    { "id": "recoleccion", "titulo": "Días y horarios de recolección", "destacada": true,
+      "palabras_clave": ["recoleccion", "residuos", "basura", "camion", "dia de recoleccion", "horario de recoleccion", "cuando pasa el camion", "sacar la basura", "contenedor", "contenedores"],
+      "respuesta": "Los días y horarios de recolección dependen de tu zona. Para saber cuándo pasa por tu cuadra, escribile al WhatsApp del Centro de Gestión Municipal de tu barrio o al CAV. Si el camión no pasó, puedo ayudarte a hacer el reclamo.",
+      "acciones": ["@cav_whatsapp"], "relacionadas": ["reclamo_recoleccion", "residuos_voluminosos", "cgm_barrios"], "verificar": true },
+    { "id": "residuos_voluminosos", "titulo": "Retiro de muebles, ramas o escombros",
+      "palabras_clave": ["residuos voluminosos", "muebles", "colchon", "retiro de muebles", "escombro", "ramas", "electrodomestico", "tirar un mueble", "voluminosos", "poda domiciliaria"],
+      "respuesta": "Para retirar muebles, colchones, ramas o escombros no los dejes en la vereda: pedí el retiro al CAV y te indican el servicio y los días. Si ya hay residuos acumulados en la calle, podés hacer el reclamo conmigo.",
+      "acciones": ["@cav_whatsapp"], "relacionadas": ["reclamo_basural", "recoleccion"], "verificar": true },
+    { "id": "alumbrado", "titulo": "Pedir más luz o nuevas luminarias",
+      "palabras_clave": ["alumbrado publico", "pedir luminaria", "luminaria nueva", "poste de luz nuevo", "mas luz en mi calle", "instalar luminaria", "iluminacion"],
+      "respuesta": "El alumbrado público es un servicio municipal. Si una luminaria está apagada o rota, hacé el reclamo conmigo. Si necesitás luminarias nuevas en tu cuadra, plantealo al CAV o en tu Centro de Gestión Municipal.",
+      "acciones": ["@cav_whatsapp"], "relacionadas": ["reclamo_luminaria", "cgm_barrios"] },
+    { "id": "limpieza_barrido", "titulo": "Limpieza, desagües y yuyos",
+      "palabras_clave": ["barrido", "limpieza de calles", "desmalezamiento", "yuyos", "pasto alto", "terreno baldio", "baldio", "desagues", "zanja", "alcantarilla", "boca de tormenta", "sumidero", "calle inundada", "se inundo", "inundacion", "inundada", "anegado", "limpieza"],
+      "respuesta": "La limpieza de calles, desagües y espacios públicos es un servicio municipal. Puedo ayudarte a armar el reclamo para que llegue al CAV.",
+      "relacionadas": ["reclamo_limpieza", "reclamo_basural"] },
+    { "id": "servicios_no_municipales", "titulo": "Agua, luz y gas (no son del Municipio)",
+      "palabras_clave": ["aysa", "edesur", "corte de luz", "sin luz en mi casa", "no tengo luz", "se fue la luz", "apagon", "corte de energia", "sin agua", "falta de agua", "perdida de agua", "cloaca", "cloacas", "gas natural", "naturgy", "sin gas", "olor a gas"],
+      "respuesta": "El agua y las cloacas (AySA), la electricidad (Edesur) y el gas dependen de las empresas prestatarias, no del Municipio. Podés reclamar a AySA al 0800-321-2482 y a Edesur al 0800-333-3787. Si sentís olor a gas, salí del lugar, no uses interruptores y llamá al 911.",
+      "acciones": [{ "tipo": "tel", "label": "Llamar a AySA", "number": "0800-321-2482" }, { "tipo": "tel", "label": "Llamar a Edesur", "number": "0800-333-3787" }, "@tel_911"],
+      "relacionadas": ["emergencias_numeros"], "verificar": true }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "menu": ["tramites", "salud", "servicios", "reclamos", "atencion", "cultura", "comunidad", "inclusion"],
+  "menu_mas": ["genero", "comercio", "social", "ambiente", "participacion", "emergencias"],
+  "categorias": [
+    { "id": "tramites", "label": "Trámites", "icon": "FileText", "alias": ["tramites", "tramite"] },
+    { "id": "salud", "label": "Salud", "icon": "HeartPulse", "alias": ["salud"] },
+    { "id": "servicios", "label": "Servicios públicos", "icon": "Recycle", "alias": ["servicios", "servicios publicos"] },
+    { "id": "reclamos", "label": "Hacer un reclamo", "icon": "Megaphone", "alias": ["reclamos"] },
+    { "id": "atencion", "label": "Atención al vecino", "icon": "Headset", "alias": ["atencion", "atencion al vecino", "contacto"] },
+    { "id": "cultura", "label": "Cultura y cursos", "icon": "Palette", "alias": ["cultura", "educacion", "cultura y cursos"] },
+    { "id": "comunidad", "label": "Comunidad Lomas", "icon": "UserRound", "alias": ["comunidad lomas"] },
+    { "id": "inclusion", "label": "Discapacidad e inclusión", "icon": "Accessibility", "alias": ["discapacidad", "inclusion"] },
+    { "id": "genero", "label": "Género y diversidad", "icon": "HeartHandshake", "alias": ["genero", "diversidad"] },
+    { "id": "comercio", "label": "Comercio y empleo", "icon": "Store", "alias": ["comercio", "empleo"] },
+    { "id": "social", "label": "Programas sociales y juventud", "icon": "Users", "alias": ["social", "programas sociales"] },
+    { "id": "ambiente", "label": "Ambiente y mascotas", "icon": "Leaf", "alias": ["ambiente", "mascotas"] },
+    { "id": "participacion", "label": "Participación", "icon": "Landmark", "alias": ["participacion"] },
+    { "id": "emergencias", "label": "Emergencias", "icon": "Siren", "alias": ["emergencias", "emergencia"] }
+  ]
+}

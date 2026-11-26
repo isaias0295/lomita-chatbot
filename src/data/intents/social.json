@@ -1,0 +1,23 @@
+{
+  "categoria": "social",
+  "ultima_revision": "2026-11-18",
+  "intents": [
+    { "id": "programas_sociales", "titulo": "Asistencia y programas sociales",
+      "palabras_clave": ["ayuda social", "programa social", "plan social", "desarrollo social", "asistencia social", "necesito ayuda", "mercaderia", "bolson de alimentos", "ayuda alimentaria", "comedor", "merendero"],
+      "respuesta": "La guía de trámites tiene una sección de **trámites sociales y asistenciales** (escritura gratuita, CUD, pensión no contributiva y asesoramiento ante situaciones de vulnerabilidad). Para asistencia directa, como alimentos o comedores, consultá en el Centro de Gestión Municipal de tu barrio o con el CAV.",
+      "acciones": [{ "tipo": "link", "label": "Trámites sociales y asistenciales", "url": "{{urls.guia_sociales}}" }, "@cav_whatsapp"],
+      "relacionadas": ["escritura_gratuita", "pension_no_contributiva", "cud"], "verificar": true },
+    { "id": "escritura_gratuita", "titulo": "Escritura gratuita de tu vivienda",
+      "palabras_clave": ["escritura", "escritura gratuita", "escritura social", "titulo de propiedad", "regularizacion dominial", "escriturar"],
+      "respuesta": "El Municipio gestiona la escritura pública gratuita del inmueble. Los requisitos y pasos están en la guía de trámites sociales y asistenciales.",
+      "acciones": [{ "tipo": "link", "label": "Ver trámite", "url": "{{urls.guia_sociales}}" }, "@cav_whatsapp"], "relacionadas": ["programas_sociales"] },
+    { "id": "pension_no_contributiva", "titulo": "Pensión no contributiva",
+      "palabras_clave": ["pension", "pensiones", "pension no contributiva", "pension por invalidez", "pension por discapacidad", "pnc", "anses"],
+      "respuesta": "En la guía de trámites sociales y asistenciales vas a ver cómo gestionar una pensión no contributiva desde Lomas de Zamora. El otorgamiento final lo resuelve el organismo nacional correspondiente.",
+      "acciones": [{ "tipo": "link", "label": "Ver trámite", "url": "{{urls.guia_sociales}}" }, "@cav_whatsapp"], "relacionadas": ["cud", "programas_sociales"] },
+    { "id": "juventud_fondo", "titulo": "Fondo Juventud y Acción Climática",
+      "palabras_clave": ["fondo juventud", "accion climatica", "proyectos ambientales", "jovenes", "juventud", "ycaf", "convocatoria jovenes"],
+      "respuesta": "El **Fondo Juventud y Acción Climática** apoya proyectos ambientales de jóvenes de 15 a 24 años presentados por organizaciones, instituciones y otros espacios. La inscripción de esta edición cerró el 5 de octubre. Mirá la web oficial por novedades de nuevas convocatorias.",
+      "acciones": [{ "tipo": "link", "label": "Ver el programa", "url": "{{urls.fondo_juventud}}" }], "relacionadas": ["congreso_comunidad"] }
+  ]
+}

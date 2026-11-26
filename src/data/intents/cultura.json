@@ -1,0 +1,22 @@
+{
+  "categoria": "cultura",
+  "ultima_revision": "2026-11-18",
+  "intents": [
+    { "id": "cultura_cursos", "titulo": "Cursos y talleres en centros culturales", "destacada": true,
+      "palabras_clave": ["curso", "cursos", "taller", "talleres", "centro cultural", "centros culturales", "inscripcion", "inscribirme", "actividades", "clases"],
+      "respuesta": "La inscripción a los programas de los centros culturales se hace desde Comunidad Lomas. Ahí podés ver las propuestas disponibles e inscribirte. Si necesitás ayuda con el registro, el CAV te acompaña.",
+      "acciones": ["@comunidad", "@cav_whatsapp"], "relacionadas": ["comunidad_registro", "cultura_agenda", "deportes"] },
+    { "id": "cultura_agenda", "titulo": "Agenda de eventos",
+      "palabras_clave": ["agenda", "eventos", "espectaculo", "recital", "show", "este fin de semana", "actividades gratis", "feria", "obra de teatro", "cine", "festival"],
+      "respuesta": "La agenda de eventos y actividades del Municipio se publica en el sitio oficial y en sus redes. Allí vas a ver fechas, lugares y si hace falta inscripción previa.",
+      "acciones": ["@home"], "relacionadas": ["cultura_cursos", "novedades"], "verificar": true },
+    { "id": "deportes", "titulo": "Deportes y colonias",
+      "palabras_clave": ["deporte", "deportes", "natatorio", "pileta", "colonia", "colonia de vacaciones", "polideportivo", "escuelas deportivas", "natacion", "gimnasio"],
+      "respuesta": "Para actividades deportivas, polideportivos y colonias de vacaciones, consultá la oferta vigente en el sitio oficial o con el CAV. Muchos programas piden inscripción previa.",
+      "acciones": ["@home", "@cav_whatsapp"], "relacionadas": ["cultura_cursos"], "verificar": true },
+    { "id": "escuelas_inscripcion", "titulo": "Inscripción escolar",
+      "palabras_clave": ["escuela", "escuelas", "inscripcion escolar", "colegio", "jardin", "anotar a mi hijo", "secundaria", "primaria", "vacante", "inscribir a mi hijo"],
+      "respuesta": "Los jardines, escuelas primarias y secundarias dependen de la Provincia de Buenos Aires, no del Municipio. La inscripción y las vacantes se consultan en el portal de la Dirección General de Cultura y Educación o en la Jefatura Distrital de Educación.",
+      "acciones": [{ "tipo": "link", "label": "Portal ABC (Provincia)", "url": "{{urls.abc}}" }, "@cav_whatsapp"], "relacionadas": ["empleo_capacitacion"], "verificar": true }
+  ]
+}

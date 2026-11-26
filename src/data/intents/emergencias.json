@@ -1,0 +1,10 @@
+{
+  "categoria": "emergencias",
+  "ultima_revision": "2026-11-18",
+  "intents": [
+    { "id": "emergencias_numeros", "titulo": "Números de emergencia", "destacada": true, "urgente": true,
+      "palabras_clave": ["emergencia", "emergencias", "numeros de emergencia", "numeros utiles", "911", "107", "bomberos", "ambulancia", "policia", "defensa civil", "numero de la policia", "numero de ambulancia"],
+      "respuesta": "Números de emergencia (gratuitos):\n• **911**: policía y emergencias.\n• **107**: SAME, emergencias médicas.\n• **100**: bomberos.\n• **144**: violencia de género.\n• **102**: derechos de niñas, niños y adolescentes.\n• **135**: asistencia emocional.",
+      "acciones": ["@tel_911", "@tel_107", "@tel_100", "@tel_144", "@tel_102", "@tel_135"], "relacionadas": ["violencia_genero", "salud_mental"] }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "categoria": "comunidad",
+  "ultima_revision": "2026-11-18",
+  "intents": [
+    { "id": "comunidad_que_es", "titulo": "¿Qué es Comunidad Lomas?", "destacada": true,
+      "palabras_clave": ["comunidad lomas", "perfil unico", "perfil digital", "plataforma digital"],
+      "respuesta": "**Comunidad Lomas** es el perfil único digital del Municipio. Te registrás una sola vez y con la misma sesión podés pedir turnos en centros de salud, inscribirte en programas de centros culturales, seguir tus expedientes y pagar tasas municipales.",
+      "acciones": ["@comunidad"], "relacionadas": ["comunidad_registro", "expediente", "tasas_pago"] },
+    { "id": "comunidad_registro", "titulo": "Registrarme en Comunidad Lomas",
+      "palabras_clave": ["registrarme", "registro comunidad", "crear cuenta", "crear usuario", "darme de alta", "alta de usuario", "abrir cuenta", "como me registro en comunidad", "registrarme en comunidad lomas", "registro en comunidad lomas", "crear cuenta en comunidad lomas"],
+      "respuesta": "Para registrarte entrá a Comunidad Lomas y cargá una sola vez tus datos básicos: nombre y apellido, DNI, correo electrónico, teléfono y domicilio. Después el sistema te reconoce y no tenés que completar formularios cada vez.",
+      "acciones": ["@comunidad"], "relacionadas": ["comunidad_clave", "comunidad_que_es"] },
+    { "id": "comunidad_clave", "titulo": "No puedo ingresar a Comunidad Lomas",
+      "palabras_clave": ["olvide la clave", "olvide mi contrasena", "contrasena", "recuperar acceso", "no puedo ingresar", "no puedo entrar", "no me deja entrar", "clave"],
+      "respuesta": "Desde la pantalla de ingreso de Comunidad Lomas buscá la opción para recuperar tu acceso. Si no te funciona, el CAV puede ayudarte.",
+      "acciones": ["@comunidad", "@cav_whatsapp"], "relacionadas": ["humano"], "verificar": true },
+    { "id": "expediente", "titulo": "Seguir un expediente o trámite",
+      "palabras_clave": ["expediente", "seguimiento de expediente", "estado de mi tramite", "estado del tramite", "como va mi tramite", "seguir mi tramite", "numero de expediente", "consultar expediente"],
+      "respuesta": "Podés seguir tus expedientes desde Comunidad Lomas. También podés consultar el estado en persona en {{cav.direccion}}, {{cav.horario_presencial}}.",
+      "acciones": ["@comunidad", "@cav_mapa"], "relacionadas": ["cav_presencial"] },
+    { "id": "tasas_pago", "titulo": "Pagar tasas municipales", "destacada": true,
+      "palabras_clave": ["tasa", "tasas", "boleta", "pagar tasa", "pagar la tasa", "deuda municipal", "servicios generales", "pagar municipal", "abl", "impuesto municipal", "pagar impuestos"],
+      "respuesta": "Las tasas municipales se pagan desde Comunidad Lomas, en la sección de pagos. Si tenés dudas sobre una boleta o una deuda, consultá con el CAV.",
+      "acciones": ["@comunidad", "@cav_whatsapp"], "relacionadas": ["comunidad_registro", "infracciones"] }
+  ]
+}

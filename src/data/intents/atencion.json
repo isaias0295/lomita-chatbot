@@ -1,0 +1,26 @@
+{
+  "categoria": "atencion",
+  "ultima_revision": "2026-11-18",
+  "intents": [
+    { "id": "cav_contacto", "titulo": "Teléfonos y WhatsApp del CAV", "destacada": true,
+      "palabras_clave": ["telefono", "telefonos", "whatsapp", "contacto", "numero de telefono", "0800", "llamar", "comunicarme", "como me comunico", "atencion al vecino", "cav", "centro de atencion vecinal", "centro de atencion"],
+      "respuesta": "Estos son los canales del Centro de Atención Vecinal (CAV):\n• WhatsApp {{cav.whatsapp}}: {{cav.horario_whatsapp}}.\n• Teléfonos {{cav.tel1}} y {{cav.tel2}}.\n• En persona: {{cav.direccion}}, {{cav.horario_presencial}}.",
+      "acciones": ["@cav_whatsapp", "@cav_tel", "@cav_tel2"], "relacionadas": ["cav_horarios", "cav_presencial", "cgm_barrios"] },
+    { "id": "cav_horarios", "titulo": "Horarios de atención",
+      "palabras_clave": ["horario", "horarios", "a que hora", "hasta que hora", "esta abierto", "atienden", "abierto", "feriado", "fin de semana", "sabado", "domingo", "cuando atienden"],
+      "respuesta": "Horarios del CAV:\n• WhatsApp: {{cav.horario_whatsapp}}.\n• Atención presencial en {{cav.direccion}}: {{cav.horario_presencial}}.\nLos horarios de centros de salud, centros culturales y otras dependencias son distintos: consultalos con el CAV.",
+      "acciones": ["@cav_whatsapp"], "relacionadas": ["cav_contacto", "cav_presencial"] },
+    { "id": "cav_presencial", "titulo": "Atención presencial: dirección",
+      "palabras_clave": ["direccion", "donde queda", "donde esta", "ubicacion", "como llegar", "atencion presencial", "azara", "ir en persona", "presencialmente", "acercarme"],
+      "respuesta": "La atención presencial del CAV es en **{{cav.direccion}}**, {{cav.horario_presencial}}. Ahí te asesoran sobre trámites, podés pedir turnos, consultar el estado de expedientes y hacer reclamos por limpieza, luminarias y otros problemas en la vía pública.",
+      "acciones": ["@cav_mapa", "@cav_whatsapp"], "relacionadas": ["cav_horarios", "expediente"] },
+    { "id": "cgm_barrios", "titulo": "Centro de Gestión Municipal de mi barrio",
+      "palabras_clave": ["centro de gestion", "cgm", "delegacion", "centro de gestion municipal", "whatsapp de mi barrio", "whatsapp del barrio", "cual es mi centro", "centro de mi zona"],
+      "respuesta": "Cada barrio tiene un Centro de Gestión Municipal (CGM) con su propio WhatsApp, para consultar directamente con tu zona. Por ejemplo, existen CGM en Centenario, Lomas y San José. Para saber cuál te corresponde y su número, consultá con el CAV.",
+      "acciones": ["@cav_whatsapp", "@home"], "relacionadas": ["cav_contacto", "puntos_inclusivos"], "verificar": true },
+    { "id": "sitio_redes", "titulo": "Sitio web y redes del Municipio",
+      "palabras_clave": ["pagina web", "sitio web", "redes sociales", "instagram", "facebook", "sitio oficial", "web del municipio"],
+      "respuesta": "En el sitio oficial del Municipio encontrás noticias, trámites, servicios y novedades.",
+      "acciones": ["@home", "@comunidad"], "relacionadas": ["novedades"] }
+  ]
+}
